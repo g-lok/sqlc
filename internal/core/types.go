@@ -111,7 +111,7 @@ func (c *Catalog) createComparisons(typeOID int64) error {
 	if err != nil {
 		return nil
 	}
-	for _, op := range strings.Split(ops, ",") {
+	for op := range strings.SplitSeq(ops, ",") {
 		if op == "" {
 			continue
 		}
