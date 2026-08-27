@@ -1,8 +1,8 @@
 module github.com/sqlc-dev/sqlc
 
-go 1.26.0
+go 1.27.0
 
-toolchain go1.26.5
+toolchain go1.27
 
 require (
 	github.com/cubicdaiya/gonp v1.0.4
